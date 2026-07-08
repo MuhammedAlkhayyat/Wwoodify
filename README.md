@@ -1,0 +1,1 @@
+Upload folder to GitHub then Cloudflare Pages.
