@@ -10,3 +10,10 @@ obj/
 # User files
 *.user
 *.suo
+
+# wrangler files
+.wrangler
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
