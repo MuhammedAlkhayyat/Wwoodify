@@ -1,0 +1,12 @@
+wwwroot\js\main.js
+wwwroot\index.html
+wwwroot\images\6.jpg
+wwwroot\images\5.jpg
+wwwroot\images\4.jpg
+wwwroot\images\3.jpg
+wwwroot\images\2.jpg
+wwwroot\images\1.jpg
+wwwroot\css\style.css
+D:\Wwoodify\wwwroot\css\style.css
+D:\Wwoodify\wwwroot\index.html
+D:\Wwoodify\wwwroot\js\main.js

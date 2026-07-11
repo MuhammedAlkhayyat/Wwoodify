@@ -1,0 +1,12 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+
+# SQLite
+*.db-shm
+*.db-wal
+
+# User files
+*.user
+*.suo
