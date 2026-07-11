@@ -28,20 +28,29 @@ app.MapGet("/api/time", () => Results.Ok(new { launchDate = launchTargetDate.ToS
 
 app.MapPost("/api/vendor", async (VendorSubmission submission, AppDbContext db) =>
 {
-    if (string.IsNullOrWhiteSpace(submission.StoreName) ||
-        string.IsNullOrWhiteSpace(submission.Phone) ||
-        string.IsNullOrWhiteSpace(submission.Email))
+    try
     {
-        return Results.BadRequest("All fields are required.");
+        if (string.IsNullOrWhiteSpace(submission.StoreName) ||
+            string.IsNullOrWhiteSpace(submission.Phone) ||
+            string.IsNullOrWhiteSpace(submission.Email))
+        {
+            return Results.BadRequest("All fields are required.");
+        }
+
+        submission.SubmittedAt = DateTime.UtcNow;
+
+        db.VendorSubmissions.Add(submission);
+        await db.SaveChangesAsync();
+
+        return Results.Ok(new { message = "Successfully registered vendor." });
     }
-
-    submission.SubmittedAt = DateTime.UtcNow;
-    db.VendorSubmissions.Add(submission);
-    await db.SaveChangesAsync();
-
-    return Results.Ok(new { message = "Successfully registered vendor." });
+    catch (Exception ex)
+    {
+        return Results.Problem(
+            detail: ex.ToString(),
+            statusCode: 500);
+    }
 });
-
 app.MapPost("/api/newsletter", async (NewsletterSubscription subscription, AppDbContext db) =>
 {
     if (string.IsNullOrWhiteSpace(subscription.Email))

@@ -60,7 +60,7 @@ D:\Wwoodify\obj\Debug\net10.0\refint\Wwoodify.dll
 D:\Wwoodify\obj\Debug\net10.0\Wwoodify.pdb
 D:\Wwoodify\obj\Debug\net10.0\Wwoodify.genruntimeconfig.cache
 D:\Wwoodify\obj\Debug\net10.0\ref\Wwoodify.dll
-D:\Wwoodify\obj\Debug\net10.0\compressed\m4x5w6956c-{0}-11nlcpexii-11nlcpexii.gz
-D:\Wwoodify\obj\Debug\net10.0\compressed\5eah5mrlkg-{0}-gvbw0c3n1n-gvbw0c3n1n.gz
 D:\Wwoodify\obj\Debug\net10.0\compressed\q61wot48yn-{0}-qwd87e7zbi-qwd87e7zbi.gz
 D:\Wwoodify\obj\Debug\net10.0\staticwebassets.upToDateCheck.txt
+D:\Wwoodify\obj\Debug\net10.0\compressed\m4x5w6956c-{0}-dsda3anon0-dsda3anon0.gz
+D:\Wwoodify\obj\Debug\net10.0\compressed\5eah5mrlkg-{0}-iauuribccp-iauuribccp.gz
