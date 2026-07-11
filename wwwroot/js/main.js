@@ -1,10 +1,30 @@
 document.addEventListener('DOMContentLoaded', () => {
     // 1. Countdown Timer
-    // Set launch date to 30 days from now
-    const launchDate = new Date();
-    launchDate.setDate(launchDate.getDate() + 30);
+    let launchDate = null;
+
+    async function initCountdown() {
+        try {
+            const response = await fetch('/api/time');
+            if (response.ok) {
+                const data = await response.json();
+                launchDate = new Date(data.launchDate).getTime();
+            } else {
+                throw new Error('Failed to fetch server time');
+            }
+        } catch (error) {
+            console.error('Error fetching launch date:', error);
+            // Fallback to local 30 days if server fails
+            const fallbackDate = new Date();
+            fallbackDate.setDate(fallbackDate.getDate() + 30);
+            launchDate = fallbackDate.getTime();
+        }
+
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+    }
 
     function updateCountdown() {
+        if (!launchDate) return;
         const now = new Date().getTime();
         const distance = launchDate - now;
 
@@ -24,10 +44,9 @@ document.addEventListener('DOMContentLoaded', () => {
         document.getElementById('seconds').innerText = String(seconds).padStart(2, '0');
     }
 
-    // Run countdown immediately and then every second
+    // Run countdown immediately
     if (document.getElementById('countdown')) {
-        updateCountdown();
-        setInterval(updateCountdown, 1000);
+        initCountdown();
     }
 
     // 2. Vendor Registration Form Handling
@@ -35,7 +54,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const vendorSuccess = document.getElementById('vendorSuccess');
 
     if (vendorForm) {
-        vendorForm.addEventListener('submit', (e) => {
+        vendorForm.addEventListener('submit', async (e) => {
             e.preventDefault();
 
             // Disable button and show loading state
@@ -44,16 +63,39 @@ document.addEventListener('DOMContentLoaded', () => {
             submitBtn.disabled = true;
             submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin me-2"></i> جاري التسجيل...';
 
-            // Simulate API request
-            setTimeout(() => {
+            const formData = new FormData(vendorForm);
+            const data = {
+                storeName: formData.get('storeName'),
+                productType: formData.get('productType'),
+                phone: formData.get('phone'),
+                email: formData.get('email')
+            };
+
+            try {
+                const response = await fetch('/api/vendor', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                if (response.ok) {
+                    // Hide form and show success message with animation
+                    vendorForm.style.display = 'none';
+                    vendorSuccess.classList.remove('d-none');
+                    vendorSuccess.classList.add('animate-fade-in');
+                } else {
+                    const errorText = await response.text();
+                    alert('حدث خطأ أثناء التسجيل: ' + errorText);
+                }
+            } catch (error) {
+                console.error('Error submitting vendor form:', error);
+                alert('حدث خطأ في الاتصال بالخادم. يرجى المحاولة لاحقاً.');
+            } finally {
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalText;
-
-                // Hide form and show success message with animation
-                vendorForm.style.display = 'none';
-                vendorSuccess.classList.remove('d-none');
-                vendorSuccess.classList.add('animate-fade-in');
-            }, 1500);
+            }
         });
     }
 
@@ -62,7 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const newsletterSuccess = document.getElementById('newsletterSuccess');
 
     if (newsletterForm) {
-        newsletterForm.addEventListener('submit', (e) => {
+        newsletterForm.addEventListener('submit', async (e) => {
             e.preventDefault();
 
             const submitBtn = newsletterForm.querySelector('button[type="submit"]');
@@ -70,14 +112,35 @@ document.addEventListener('DOMContentLoaded', () => {
             submitBtn.disabled = true;
             submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>';
 
-            setTimeout(() => {
+            const formData = new FormData(newsletterForm);
+            const data = {
+                email: formData.get('email')
+            };
+
+            try {
+                const response = await fetch('/api/newsletter', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(data)
+                });
+
+                if (response.ok) {
+                    newsletterForm.style.display = 'none';
+                    newsletterSuccess.classList.remove('d-none');
+                    newsletterSuccess.classList.add('animate-fade-in');
+                } else {
+                    const errorText = await response.text();
+                    alert('حدث خطأ أثناء الاشتراك: ' + errorText);
+                }
+            } catch (error) {
+                console.error('Error submitting newsletter form:', error);
+                alert('حدث خطأ في الاتصال بالخادم. يرجى المحاولة لاحقاً.');
+            } finally {
                 submitBtn.disabled = false;
                 submitBtn.innerHTML = originalText;
-
-                newsletterForm.style.display = 'none';
-                newsletterSuccess.classList.remove('d-none');
-                newsletterSuccess.classList.add('animate-fade-in');
-            }, 1200);
+            }
         });
     }
 
