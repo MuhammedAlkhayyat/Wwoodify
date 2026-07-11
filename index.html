@@ -12,172 +12,455 @@
 </head>
 
 <body>
-    <nav class="navbar navbar-expand-lg fixed-top glass">
+    <!-- Background Glowing Orbs -->
+    <div class="glowing-orb orb-1"></div>
+    <div class="glowing-orb orb-2"></div>
+    <div class="glowing-orb orb-3"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg fixed-top">
         <div class="container">
-            <a class="navbar-brand fw-bold text-white" href="#">Wwoodify</a>
-            <div class="ms-auto"><a href="#vendor" class="btn btn-success">سجل متجرك</a></div>
+            <a class="navbar-brand fw-bold" href="#">Wwoodify</a>
+            <button class="navbar-toggler border-0 text-white" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+                <i class="fas fa-bars"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3 text-center">
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="#">الرئيسية</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="#features">مميزاتنا</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="#about">من نحن</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white fw-bold" href="#vendor">سجل كبائع</a>
+                    </li>
+                </ul>
+                <div class="ms-lg-4 text-center">
+                    <a href="#vendor" class="btn btn-primary-custom">ابدأ البيع الآن</a>
+                </div>
+            </div>
         </div>
     </nav>
 
-    <header>
-        <section class="hero">
-            <div class="container mx-1800">
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Left Side -->
+                <div class="col-lg-5 text-white text-lg-start text-center mb-5 mb-lg-0">
+                    <span class="hero-badge mb-3">
+                        <i class="fas fa-circle"></i> قريباً جداً
+                    </span>
+                    <h1 class="display-3 fw-bold mb-3">
+                        كل شيء...
+                        <br>
+                        <span class="text-success">بمكان واحد</span>
+                    </h1>
+                    <p class="lead text-secondary mb-4">
+                        أول منصة عراقية متكاملة تجمع آلاف المنتجات والمتاجر والوكالات في مكان واحد. تسوق بذكاء وسهولة من
+                        أي مكان في العراق.
+                    </p>
 
-                <div class="row align-items-center">
-
-                    <!-- Left Side -->
-                    <div class="col-lg-3 text-white">
-
-                        <span class="badge bg-success px-3 py-2 mb-3">
-                            قريباً
-                        </span>
-
-                        <h1 class="display-2 fw-bold mb-4">
-                            كل شيء...
-                            <br>
-                            <span class="text-success">بمكان واحد</span>
-                        </h1>
-
-                        <p class="lead text-secondary mb-4">
-                            أول منصة عراقية تجمع آلاف المنتجات والمتاجر والوكالات
-                            في مكان واحد.
-                        </p>
-
-                        <a href="#vendor" class="btn btn-success btn-lg px-5">
-                            سجل متجرك
-                        </a>
-
+                    <!-- Countdown Timer -->
+                    <div class="countdown-container justify-content-center justify-content-lg-start" id="countdown">
+                        <div class="countdown-box">
+                            <div class="countdown-num" id="days">00</div>
+                            <div class="countdown-label">أيام</div>
+                        </div>
+                        <div class="countdown-box">
+                            <div class="countdown-num" id="hours">00</div>
+                            <div class="countdown-label">ساعة</div>
+                        </div>
+                        <div class="countdown-box">
+                            <div class="countdown-num" id="minutes">00</div>
+                            <div class="countdown-label">دقيقة</div>
+                        </div>
+                        <div class="countdown-box">
+                            <div class="countdown-num" id="seconds">00</div>
+                            <div class="countdown-label">ثانية</div>
+                        </div>
                     </div>
 
-                    <!-- Right Side -->
-                    <div class="col-lg-9">
+                    <div
+                        class="d-flex flex-column flex-sm-row gap-3 justify-content-center justify-content-lg-start mt-4">
+                        <a href="#vendor" class="btn btn-primary-custom btn-lg">سجل متجرك</a>
+                        <a href="#about" class="btn btn-secondary-custom btn-lg">تعرف علينا</a>
+                    </div>
+                </div>
 
-                        <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel"
-                            data-bs-interval="3000">
-
-                            <div class="carousel-inner rounded-5">
-
-                                <div class="carousel-item active">
-                                    <img src="images/1.jpg" class="d-block w-100 hero-image">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="images/2.jpg" class="d-block w-100 hero-image">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="images/4.jpg" class="d-block w-100 hero-image">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="images/5.jpg" class="d-block w-100 hero-image">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="images/6.jpg" class="d-block w-100 hero-image">
-                                </div>
-<!-- 
-                                <div class="carousel-item">
-                                    <img src="images/7.jpg" class="d-block w-100 hero-image">
-                                </div>
-
-                                <div class="carousel-item">
-                                    <img src="images/9.jpg" class="d-block w-100 hero-image">
-                                </div> -->
-
+                <!-- Right Side -->
+                <div class="col-lg-7">
+                    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel"
+                        data-bs-interval="3000">
+                        <div class="carousel-inner">
+                            <div class="carousel-item active">
+                                <img src="images/1.jpg" class="d-block w-100 hero-image" alt="Furniture Showcase">
                             </div>
+                            <div class="carousel-item">
+                                <img src="images/2.jpg" class="d-block w-100 hero-image" alt="Electronics Showcase">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/4.jpg" class="d-block w-100 hero-image" alt="Modern Sofa">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/5.jpg" class="d-block w-100 hero-image" alt="Smart Devices">
+                            </div>
+                            <div class="carousel-item">
+                                <img src="images/6.jpg" class="d-block w-100 hero-image" alt="Fashion Trends">
+                            </div>
+                        </div>
+                        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="prev">
+                            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">السابق</span>
+                        </button>
+                        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
+                            data-bs-slide="next">
+                            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                            <span class="visually-hidden">التالي</span>
+                        </button>
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"
+                                aria-current="true"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+                            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
 
-                            <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel"
-                                data-bs-slide="prev">
+    <!-- Stats Section -->
+    <section class="stats-section text-center">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <div class="stat-num">250+</div>
+                        <div class="stat-label">متجر مسجل</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <div class="stat-num">7000+</div>
+                        <div class="stat-label">منتج مميز</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <div class="stat-num">18</div>
+                        <div class="stat-label">محافظة عراقية</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-card">
+                        <div class="stat-num">24/7</div>
+                        <div class="stat-label">دعم فني متواصل</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                                <span class="carousel-control-prev-icon"></span>
+    <!-- Features Section -->
+    <section id="features" class="py-5 my-5">
+        <div class="container">
+            <h2 class="section-title">لماذا تختار Wwoodify؟</h2>
+            <p class="section-subtitle">نحن نقدم لك تجربة تسوق فريدة ومميزة تجمع بين السهولة والأمان والسرعة في تلبية
+                طلباتك.</p>
+            <div class="row g-4 mt-2">
+                <div class="col-lg-4">
+                    <div class="premium-card text-center h-100">
+                        <div class="feature-icon mx-auto">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">توصيل سريع وآمن</h4>
+                        <p class="text-secondary mb-0">نغطي كافة محافظات العراق بشبكة توصيل سريعة وموثوقة تضمن وصول
+                            منتجاتك بأمان تام.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="premium-card text-center h-100">
+                        <div class="feature-icon mx-auto">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">تنوع المتاجر والمنتجات</h4>
+                        <p class="text-secondary mb-0">آلاف المنتجات من مختلف الفئات (أثاث، إلكترونيات، ملابس، مواد
+                            غذائية) في مكان واحد.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="premium-card text-center h-100">
+                        <div class="feature-icon mx-auto">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">أمان وضمان كامل</h4>
+                        <p class="text-secondary mb-0">نضمن لك جودة المنتجات مع خيارات دفع مرنة وآمنة عند الاستلام أو
+                            عبر الدفع الإلكتروني.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
-                            </button>
+    <!-- About Us Section -->
+    <section id="about" class="py-5 my-5">
+        <div class="container">
+            <h2 class="section-title">من نحن: نحن أول مشروع تسوق إلكتروني عراقي 100%</h2>
+            <p class="section-subtitle">رؤية عراقية طموحة تهدف إلى إحداث ثورة في عالم التجارة الإلكترونية المحلية، بأيدي
+                وعقول شبابية عراقية تبني المستقبل الرقمي.</p>
 
-                            <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel"
-                                data-bs-slide="next">
+            <div class="row g-5 align-items-center mt-3">
+                <!-- Story Column -->
+                <div class="col-lg-6">
+                    <span class="hero-badge mb-3">
+                        <i class="fas fa-heart text-danger animate-pulse"></i> صنع في العراق
+                    </span>
+                    <h3 class="fw-bold mb-4">نهدف إلى بناء الجسر الرقمي الأكبر بين المتاجر العراقية والمستهلكين</h3>
+                    <p class="text-secondary mb-4 lead">
+                        Wwoodify ليس مجرد متجر إلكتروني آخر، بل هو منصة وطنية متكاملة تسعى لتمكين المشاريع العراقية،
+                        بدءاً من الحرفيين الصغار وأصحاب المشاريع المنزلية إلى كبرى الوكالات والمحلات التجارية.
+                    </p>
 
-                                <span class="carousel-control-next-icon"></span>
+                    <div class="row g-4">
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="text-success fs-3"><i class="fas fa-users"></i></div>
+                                <div>
+                                    <h6 class="fw-bold text-white mb-1">أيدي عراقية 100%</h6>
+                                    <p class="text-secondary small mb-0">المشروع بالكامل من الفكرة والتصميم إلى البرمجة
+                                        والإدارة بأيدي شباب عراقيين.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="text-success fs-3"><i class="fas fa-hand-holding-heart"></i></div>
+                                <div>
+                                    <h6 class="fw-bold text-white mb-1">شريك التاجر المحلي</h6>
+                                    <p class="text-secondary small mb-0">نساعد أصحاب المحلات والمشاريع المنزلية على
+                                        النمو والانتشار الرقمي مجاناً.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="text-success fs-3"><i class="fas fa-chart-line"></i></div>
+                                <div>
+                                    <h6 class="fw-bold text-white mb-1">رؤية تنموية</h6>
+                                    <p class="text-secondary small mb-0">نسعى لتغطية كافة مناطق العراق وتوفير فرص عمل
+                                        لآلاف الشباب العراقيين.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <div class="d-flex align-items-start gap-3">
+                                <div class="text-success fs-3"><i class="fas fa-user-shield"></i></div>
+                                <div>
+                                    <h6 class="fw-bold text-white mb-1">ضمان وحماية كاملة</h6>
+                                    <p class="text-secondary small mb-0">نضمن حقوق المشتري والبائع من خلال سياسات واضحة
+                                        وخدمة عملاء حقيقية.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
-                            </button>
-                            <div class="carousel-indicators">
-                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0"
-                                    class="active"></button>
-                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
-                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
-                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
-                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="4"></button>
-                                <!-- <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="5"></button>
-                                <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="6"></button> -->
-                                <!-- <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="7"></button> -->
+                <!-- Interactive Tabs Column -->
+                <div class="col-lg-6">
+                    <div class="about-tabs-container">
+                        <div class="d-flex justify-content-center justify-content-lg-start gap-2 mb-4">
+                            <button class="about-tab-btn active" data-tab="vision">رؤيتنا</button>
+                            <button class="about-tab-btn" data-tab="mission">رسالتنا</button>
+                            <button class="about-tab-btn" data-tab="values">قيمنا</button>
+                        </div>
+
+                        <div class="about-tab-content active" id="tab-vision">
+                            <div class="premium-card">
+                                <h4 class="fw-bold mb-3 text-success d-flex align-items-center gap-2">
+                                    <i class="fas fa-eye"></i> رؤيتنا
+                                </h4>
+                                <p class="lead text-secondary mb-0">أن نكون المنصة الأولى والخيار المفضل للتسوق
+                                    الإلكتروني في العراق، من خلال تقديم تجربة تسوق رقمية متكاملة تضاهي المنصات العالمية
+                                    بهوية عراقية أصيلة.</p>
                             </div>
                         </div>
 
+                        <div class="about-tab-content d-none" id="tab-mission">
+                            <div class="premium-card">
+                                <h4 class="fw-bold mb-3 text-success d-flex align-items-center gap-2">
+                                    <i class="fas fa-bullseye"></i> رسالتنا
+                                </h4>
+                                <p class="lead text-secondary mb-0">تمكين المتاجر والشركات العراقية من التحول الرقمي
+                                    وتسهيل وصولهم للمستهلكين، مع توفير تجربة تسوق آمنة، سريعة، وموثوقة للمواطن العراقي
+                                    في جميع المحافظات.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-tab-content d-none" id="tab-values">
+                            <div class="premium-card">
+                                <h4 class="fw-bold mb-3 text-success d-flex align-items-center gap-2">
+                                    <i class="fas fa-handshake"></i> قيمنا
+                                </h4>
+                                <ul class="list-unstyled text-secondary lead mb-0">
+                                    <li class="mb-3 d-flex align-items-start gap-2">
+                                        <i class="fas fa-check-circle text-success mt-1"></i>
+                                        <div>
+                                            <strong>الشفافية والنزاهة:</strong> نلتزم بالصدق والوضوح في كافة تعاملاتنا
+                                            مع المشترين والبائعين.
+                                        </div>
+                                    </li>
+                                    <li class="mb-3 d-flex align-items-start gap-2">
+                                        <i class="fas fa-check-circle text-success mt-1"></i>
+                                        <div>
+                                            <strong>دعم المنتج المحلي:</strong> نضع التاجر والمنتج العراقي في مقدمة
+                                            أولوياتنا لدعم اقتصادنا الوطني.
+                                        </div>
+                                    </li>
+                                    <li class="d-flex align-items-start gap-2">
+                                        <i class="fas fa-check-circle text-success mt-1"></i>
+                                        <div>
+                                            <strong>الابتكار المستمر:</strong> نسعى دائماً لتطوير خدماتنا وحلولنا
+                                            التقنية لتسهيل حياة عملائنا.
+                                        </div>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
                     </div>
-
                 </div>
-
             </div>
-        </section>
-    </header>
+        </div>
+    </section>
 
-    <section class="py-5 stats">
+    <!-- Vendor Registration & Newsletter Section -->
+    <section id="vendor" class="py-5 my-5">
         <div class="container">
-            <div class="row text-center">
-                <div class="col">
-                    <h2>250+</h2>
-                    <p>متجر</p>
+            <div class="row g-5">
+                <!-- Vendor Registration Form -->
+                <div class="col-lg-6">
+                    <div class="premium-card h-100">
+                        <h3 class="fw-bold mb-3 text-center text-lg-start">تسجيل البائعين</h3>
+                        <p class="text-secondary mb-4 text-center text-lg-start">انضم إلى مئات التجار والوكالات في
+                            العراق وابدأ ببيع منتجاتك فور الانطلاق.</p>
+
+                        <form id="vendorForm">
+                            <div class="mb-3">
+                                <label class="form-label">اسم المتجر</label>
+                                <input class="form-control" placeholder="أدخل اسم متجرك" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">نوع المنتجات</label>
+                                <select class="form-select">
+                                    <option>أثاث وديكور</option>
+                                    <option>إلكترونيات وأجهزة</option>
+                                    <option>ملابس وأزياء</option>
+                                    <option>مواد غذائية واستهلاكية</option>
+                                    <option>أخرى</option>
+                                </select>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">رقم الهاتف</label>
+                                <input class="form-control" pattern="07[0-9]{9}" placeholder="07XXXXXXXXX" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">البريد الإلكتروني</label>
+                                <input type="email" class="form-control" placeholder="name@example.com" required>
+                            </div>
+                            <button type="submit" class="btn btn-primary-custom w-100 btn-lg mt-2">سجل متجرك
+                                الآن</button>
+                        </form>
+
+                        <div id="vendorSuccess" class="alert alert-success mt-3 d-none text-center">
+                            <i class="fas fa-check-circle fa-2x mb-2 text-success"></i>
+                            <h5 class="fw-bold">تم تسجيل طلبك بنجاح!</h5>
+                            <p class="mb-0">راح نتواصل وياك عن قريب جداً حتى نساعدك تفتح متجرك وتبدأ البيع.</p>
+                        </div>
+                    </div>
                 </div>
-                <div class="col">
-                    <h2>7000+</h2>
-                    <p>منتج</p>
-                </div>
-                <div class="col">
-                    <h2>18</h2>
-                    <p>محافظة</p>
-                </div>
-                <div class="col">
-                    <h2>24/7</h2>
-                    <p>دعم</p>
+
+                <!-- Customer Newsletter Form -->
+                <div class="col-lg-6">
+                    <div class="premium-card h-100 d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="fw-bold mb-3 text-center text-lg-start">كن أول من يعلم</h3>
+                            <p class="text-secondary mb-4 text-center text-lg-start">سجل بريدك الإلكتروني لتكون أول من
+                                يحصل على إشعار عند الانطلاق الرسمي للمنصة، بالإضافة إلى عروض وخصومات حصرية للمشتركين
+                                الأوائل.</p>
+                        </div>
+
+                        <div class="my-auto py-4">
+                            <form id="newsletterForm" class="d-flex flex-column gap-3">
+                                <div class="mb-2">
+                                    <label class="form-label text-start d-block">البريد الإلكتروني</label>
+                                    <input type="email" class="form-control" placeholder="name@example.com" required>
+                                </div>
+                                <button type="submit" class="btn btn-primary-custom btn-lg w-100">اشترك الآن</button>
+                            </form>
+
+                            <div id="newsletterSuccess" class="alert alert-success mt-3 d-none text-center">
+                                <i class="fas fa-bell fa-2x mb-2 text-success"></i>
+                                <h5 class="fw-bold">شكراً لاشتراكك!</h5>
+                                <p class="mb-0">تم تسجيل بريدك الإلكتروني بنجاح. سنقوم بإعلامك فور انطلاق المنصة وعروضنا
+                                    الخاصة.</p>
+                            </div>
+                        </div>
+
+                        <div class="text-center mt-4">
+                            <h6 class="text-muted fw-bold mb-3">تابعنا على وسائل التواصل الاجتماعي</h6>
+                            <div class="d-flex justify-content-center gap-3">
+                                <a href="#"
+                                    class="btn btn-secondary-custom p-0 d-flex align-items-center justify-content-center"
+                                    style="width: 45px; height: 45px; border-radius: 50%;"><i
+                                        class="fab fa-facebook-f"></i></a>
+                                <a href="#"
+                                    class="btn btn-secondary-custom p-0 d-flex align-items-center justify-content-center"
+                                    style="width: 45px; height: 45px; border-radius: 50%;"><i
+                                        class="fab fa-instagram"></i></a>
+                                <a href="#"
+                                    class="btn btn-secondary-custom p-0 d-flex align-items-center justify-content-center"
+                                    style="width: 45px; height: 45px; border-radius: 50%;"><i
+                                        class="fab fa-tiktok"></i></a>
+                                <a href="#"
+                                    class="btn btn-secondary-custom p-0 d-flex align-items-center justify-content-center"
+                                    style="width: 45px; height: 45px; border-radius: 50%;"><i
+                                        class="fab fa-whatsapp"></i></a>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="about" class="container py-5">
-        <div class="card p-5 shadow-lg border-0 darkcard">
-            <h2 class="mb-4">من نحن</h2>
-            <p>نحن المتجر الالكتروني الاول بالعراق والذي يحتوي على عدد كبير من المنتجات والمتاجر والوكالات الموجوده
-                بالعراق. كل شي يوصل لبيتك من خلالنا.</p>
-        </div>
-    </section>
-
-    <section id="vendor" class="container py-5">
-        <div class="row justify-content-center">
-            <div class="col-lg-7">
-                <div class="card border-0 shadow-lg p-4 darkcard">
-                    <h2 class="mb-4 text-center">تسجيل البائعين</h2>
-                    <form onsubmit="event.preventDefault();document.getElementById('ok').classList.remove('d-none');">
-                        <input class="form-control mb-3" placeholder="اسم المتجر" required>
-                        <select class="form-select mb-3">
-                            <option>أثاث</option>
-                            <option>إلكترونيات</option>
-                            <option>ملابس</option>
-                            <option>مواد غذائية</option>
-                            <option>أخرى</option>
-                        </select>
-                        <input class="form-control mb-3" pattern="07[0-9]{9}" placeholder="07XXXXXXXXX" required>
-                        <input type="email" class="form-control mb-3" placeholder="البريد الإلكتروني" required>
-                        <button class="btn btn-success w-100 btn-lg">سجل متجرك</button>
-                    </form>
-                    <div id="ok" class="alert alert-success mt-3 d-none">راح نتواصل وياك عن قريب حتى تفتح متجرك.</div>
+    <!-- Footer -->
+    <footer class="py-5 text-center text-secondary">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-4 text-md-start text-center mb-3 mb-md-0">
+                    <span class="fw-bold text-white fs-4">Wwoodify</span>
+                </div>
+                <div class="col-md-4 text-center mb-3 mb-md-0">
+                    <p class="mb-0">© 2026 Wwoodify. جميع الحقوق محفوظة.</p>
+                </div>
+                <div class="col-md-4 text-md-end text-center">
+                    <a href="#" class="footer-link me-3">سياسة الخصوصية</a>
+                    <a href="#" class="footer-link">الشروط والأحكام</a>
                 </div>
             </div>
         </div>
-    </section>
+    </footer>
 
-    <footer class="py-4 text-center text-secondary">© 2026 Wwoodify</footer>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 
 </html>
